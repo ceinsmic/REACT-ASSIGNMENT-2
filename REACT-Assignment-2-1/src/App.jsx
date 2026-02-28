@@ -5,7 +5,6 @@ import './App.css'
 import SearchForm from './Components/Searchform.jsx'  
 
 function App() {
-  const [count, setCount] = useState(0)
     const [recipelist, setrecipelist] = useState([]); //MEAL LIST?
     const [hasrunonce, sethasrunonce] = useState(true);
     //Can only search through the a section of their database since it was free.
